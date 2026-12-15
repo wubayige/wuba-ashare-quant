@@ -1,0 +1,19 @@
+# Python & 虚拟环境
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+
+# 运行缓存、历史报告与导出信号
+reports/
+
+# 个人隐私配置与持仓台账（请使用 *.example.* 模板）
+portfolio/decision_tracker.csv
+profile/investor_profile.md
+profile/wuba_watchlist.txt
+
+# 动态生成的每日单页看板 HTML
+雾吧每日看盘主页.html
+雾吧每日策略分享版.html
+*.html
